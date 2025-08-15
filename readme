@@ -1,0 +1,57 @@
+# GlowCart – Minimal Cosmetic E-commerce App
+
+A React Native CLI demo app for beauty/cosmetic shopping, built for the assignment.
+
+## Features
+
+- Onboarding screen with logo, tagline, and "Get Started"
+- Login and Register screens (with social login UI placeholders)
+- Home screen: fetches products from DummyJSON, filters for cosmetics, search, pagination, product cards
+- Product Details: image, title, price, description, highlights, reviews, "Add to Bag"
+- Profile: mock user info, sections, logout
+- Context API for user/bag state
+- FlatList for product rendering
+- Custom reusable components
+- Fade-in animation for product cards
+
+## Setup
+
+1. **Clone the repo**
+2. **Install dependencies:**
+   ```sh
+   npm install @react-navigation/native @react-navigation/stack react-native-gesture-handler react-native-safe-area-context react-native-screens axios
+   ```
+3. **iOS only:**
+   ```sh
+   cd ios && pod install
+   ```
+4. **Run the app:**
+   ```sh
+   npx react-native run-android
+   # or
+   npx react-native run-ios
+   ```
+
+## Screenshots
+
+_Add screenshots or GIFs here_
+
+## Demo Video
+
+[Demo Video Link](#) <!-- Replace with your Loom/Jam/YouTube/Drive link -->
+
+## Known Issues / Assumptions
+
+- Cosmetic products are filtered by keywords from DummyJSON; fallback to mock data if none found.
+- Social login buttons are UI-only.
+- Dimensions/warranty/shipping are mocked.
+- Single-file approach for demo; split into components for production.
+- No real authentication or persistent storage.
+
+## Time Taken
+
+_Replace with your time taken_
+
+---
+
+**Assignment by:** [Your Name]
